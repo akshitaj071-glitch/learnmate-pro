@@ -1,0 +1,10 @@
+[CYBERSECURITY INDUSTRY MILESTONES]
+- Networking Basics: OSI Model, TCP/IP, Wireshark packet capture analysis.
+- Linux & Scripting: Bash scripting fundamentals, file permissions, cron jobs.
+- Vulnerability Assessment: OWASP Top 10, Port scanning using Nmap, Burp Suite intercepting proxies.
+- Red Teaming / Ethical Hacking: Privilege escalation techniques, Metasploit framework execution, Active Directory exploitation.
+
+[BACKEND DEVELOPMENT MILESTONES]
+- Java Foundations: OOPs principles, collections framework, multi-threading.
+- Spring Boot Core: Dependency injection, Spring MVC architecture, REST API controllers.
+- Database & Persistence: Hibernate ORM, PostgreSQL connection mapping, Spring Data JPA optimization.

@@ -1,0 +1,16 @@
+{
+  "agent_name": "LearnMate Pro",
+  "platform": "IBM watsonx Orchestrate",
+  "tenant_status": "Academic Sandbox (AICTE Track)",
+  "runtime_configuration": {
+    "default_tenant_model": "GPT-OSS 120B",
+    "target_production_model": "IBM Granite 13b-instruct",
+    "model_selection_status": "Locked by Administrator",
+    "routing_fallback_strategy": "In-context instruction enforcement via system prompt"
+  },
+  "capabilities": [
+    "Domain Discovery",
+    "Technical Gap Analysis",
+    "Adaptive Roadmap Generation"
+  ]
+}
